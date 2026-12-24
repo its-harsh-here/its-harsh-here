@@ -178,8 +178,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff003c,50:00FF9D,100:00C2FF&height=4" />
 <br/>
 
-![](https://komarev.com/ghpvc/?username=itsharshhere&color=green)
-
 <!-- =========================================================================================
      4. ANIMATED WAVING FOOTER
      ========================================================================================= -->
