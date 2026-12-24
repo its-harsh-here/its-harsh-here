@@ -17,7 +17,6 @@
 
 <!-- Animated Typing Stream of Your Exact About Me Bullets -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1000&color=00FF9D&background=0D1117&center=true&vCenter=true&width=920&height=45&lines=%F0%9F%8E%93+B.Tech+Computer+Science+%40+Manipal+Institute+of+Technology%2C+Bengaluru;%F0%9F%A4%96+Interested+in+Research%2C+Competitive+Programming%2C+CTF+as+well+as+Hackathons;%F0%9F%8E%AF+Goal%3A+Build+impactful+systems+%26+pursue+advanced+research+in+AI+%26+Cybersecurity" alt="About Me Stream" />
-
 <table width="100%">
   <tr>
     <td width="33%" align="center" valign="top">
@@ -178,6 +177,8 @@
 <br/>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff003c,50:00FF9D,100:00C2FF&height=4" />
 <br/>
+
+![](https://komarev.com/ghpvc/?username=itsharshhere&color=green)
 
 <!-- =========================================================================================
      4. ANIMATED WAVING FOOTER
